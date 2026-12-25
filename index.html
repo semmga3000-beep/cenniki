@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ценники за минуту</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="panel">
+    <h1>Ценники за минуту</h1>
+    <p>Вставьте список товаров и распечатайте ценники на листе A4.</p>
+
+    <label for="shop">Название магазина</label>
+    <input id="shop" placeholder="Лавка у дома" maxlength="40">
+
+    <label for="list">Товары: по одному в строке, «название; цена»</label>
+    <textarea id="list" rows="7">Мёд липовый 0,5 л; 450
+Чай травяной; 180
+Варенье из малины; 320</textarea>
+
+    <button id="print">Распечатать / сохранить PDF</button>
+    <p id="status"></p>
+
+    <details>
+      <summary>У меня есть ключ</summary>
+      <input id="key" placeholder="Вставьте ключ" autocomplete="off">
+      <button id="activate">Включить ключ</button>
+      <p id="keyMsg"></p>
+    </details>
+  </main>
+
+  <section id="sheet"></section>
+
+  <script src="public.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

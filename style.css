@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; font-family: system-ui, Arial, sans-serif; background: #f4f4f0; color: #222; }
+.panel { max-width: 620px; margin: 0 auto; background: #fff; padding: 20px; border-radius: 12px; }
+h1 { margin: 0 0 8px; }
+label { display: block; margin: 14px 0 6px; font-weight: 600; }
+input, textarea { width: 100%; padding: 10px; font: inherit; font-size: 16px; border: 1px solid #bbb; border-radius: 8px; }
+button { width: 100%; margin-top: 12px; padding: 14px; font: inherit; font-weight: 700; border: 0; border-radius: 8px; background: #1769aa; color: #fff; cursor: pointer; }
+details { margin-top: 16px; }
+details input { margin-top: 10px; }
+#sheet { max-width: 620px; margin: 16px auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.tag { background: #fff; border: 2px dashed #555; padding: 10px; text-align: center; min-height: 120px; display: flex; flex-direction: column; justify-content: space-between; break-inside: avoid; overflow-wrap: anywhere; }
+.tag small { color: #555; }
+.tag b { font-size: 30px; }
+
+@media print {
+  @page { size: A4; margin: 8mm; }
+  body { background: #fff; padding: 0; }
+  .panel { display: none; }
+  #sheet { display: none; }
+  body.allowed #sheet { display: grid; max-width: none; margin: 0; gap: 4mm; }
+  .tag { min-height: 40mm; }
+}
